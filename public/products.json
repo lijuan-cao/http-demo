@@ -1,0 +1,29 @@
+[
+  {
+    "id": "12345",
+    "name": "Awesome T-Shirt",
+    "description": "A comfortable and stylish t-shirt for everyday wear.",
+    "price": 19.99,
+    "category": "clothing",
+    "image_url": "https://example.com/images/tshirt.jpg",
+    "in_stock": true
+  },
+  {
+    "id": "67890",
+    "name": "Sleek Headphones",
+    "description": "High-quality headphones with noise cancellation.",
+    "price": 99.99,
+    "category": "electronics",
+    "image_url": "https://example.com/images/headphones.jpg",
+    "in_stock": false
+  },
+  {
+    "id": "11223",
+    "name": "Cozy Blanket",
+    "description": "A soft and warm blanket perfect for snuggling.",
+    "price": 29.5,
+    "category": "home goods",
+    "image_url": "https://example.com/images/blanket.jpg",
+    "in_stock": true
+  }
+]
